@@ -27,6 +27,7 @@ PolyaGammaSamplers = "0.1.0"
 SparseArrays = "1.11.0"
 Statistics = "1.11.1"
 StatsBase = "0.34.5"
+Utils = "1.1"
 julia = "1"
 
 [extras]

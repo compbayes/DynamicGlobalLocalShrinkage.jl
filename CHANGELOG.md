@@ -6,6 +6,8 @@
   update of ϕ and in its log prior for grouped data. Results are unchanged, but with
   deprecation warnings enabled (as in `Pkg.test`) each call to the deprecated constructor
   took about 60 ms on Julia 1.11, which made the Gibbs sampler roughly 200 times slower.
+- Added the missing compat entry `Utils = "1.1"` (`slice_sample_bounded` needs Utils 1.1).
+- The Codecov patch check is switched off (the setting in `codecov.yml` was at the wrong level).
 
 ## [1.0.5] - 2026-03-29
 ### Changed

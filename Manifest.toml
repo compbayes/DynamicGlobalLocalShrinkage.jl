@@ -2,7 +2,7 @@
 
 julia_version = "1.12.4"
 manifest_format = "2.0"
-project_hash = "fd8fbab85d1314edab62cefdfb77425ee4794918"
+project_hash = "1d6d4056f835f23bc581004aaccae0accb2f15fc"
 
 [[deps.ADTypes]]
 git-tree-sha1 = "0a81a018463de6c3f4f2c9360121c562e5add9e4"
@@ -511,10 +511,10 @@ uuid = "f43a241f-c20a-4ad4-852c-f6b1247861c6"
 version = "1.7.0"
 
 [[deps.DynamicGlobalLocalShrinkage]]
-deps = ["BandedMatrices", "Colors", "Distributions", "LinearAlgebra", "PDMats", "PolyaGammaSamplers", "SparseArrays", "Statistics", "StatsBase", "Utils"]
+deps = ["BandedMatrices", "Colors", "Distributions", "LinearAlgebra", "LocalRegistry", "PDMats", "PolyaGammaSamplers", "SparseArrays", "Statistics", "StatsBase", "Utils"]
 path = "."
 uuid = "95f0ba86-bb51-4e4e-bc21-89dc4565d801"
-version = "1.3.1"
+version = "1.3.2"
 
 [[deps.EnumX]]
 git-tree-sha1 = "c49898e8438c828577f04b92fc9368c388ac783c"
