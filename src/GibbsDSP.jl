@@ -63,7 +63,7 @@ function logpost_ϕ(ϕ, h, ξ, μ̄, σ²ₙ, ϕ₀, κ₀, groupsize)
     mean_h = μ̄ .+ ϕ̄ .* (h[1:end-1] .- μ̄)
     stdev_h = sqrt.(σ̄²ₙ ./ ξ[2:end])
     loglik = sum(logpdf.(Normal.(mean_h, stdev_h), h[2:end]))
-    logprior = logpdf(Truncated(Normal(ϕ₀, κ₀), -1, 1), ϕ)
+    logprior = logpdf(truncated(Normal(ϕ₀, κ₀), -1, 1), ϕ)
     return loglik + logprior
 end
 
