@@ -25,7 +25,7 @@ function Updateϕ(y, ξ, μ, σ²ₙ, ϕ₀, κ₀)
     w = (xx / σ²ₙ) * κₜ²
     ϕ̂ = xy / xx
     ϕₜ = w * ϕ̂ + (1 - w) * ϕ₀
-    return rand(Truncated(Normal(ϕₜ, sqrt(κₜ²)), -1, 1))
+    return rand(truncated(Normal(ϕₜ, sqrt(κₜ²)), -1, 1))
 end
 
 
